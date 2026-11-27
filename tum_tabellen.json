@@ -1,0 +1,819 @@
+{
+ "antiketten": {
+  "2": {
+   "antiketten": 2,
+   "fehlfaelle": 0
+  },
+  "3": {
+   "antiketten": 9,
+   "fehlfaelle": 0
+  },
+  "4": {
+   "antiketten": 114,
+   "fehlfaelle": 0
+  },
+  "5": {
+   "antiketten": 6894,
+   "fehlfaelle": 0
+  }
+ },
+ "exakt": {
+  "block3": {
+   "bedarfe": 78125,
+   "beispiel": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "ganzzahlig_unzulaessig": 598,
+   "gebrochen": 598,
+   "lp_zulaessig": 2336
+  },
+  "block5": {
+   "bedarfe": 78125,
+   "beispiel": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "ganzzahlig_unzulaessig": 172,
+   "gebrochen": 172,
+   "lp_zulaessig": 544
+  },
+  "zwei": {
+   "bedarfe": 78125,
+   "beispiel": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "ganzzahlig_unzulaessig": 1,
+   "gebrochen": 172,
+   "lp_zulaessig": 6088
+  }
+ },
+ "familien": {
+  "block3_kosten": {
+   "abrunden_billiger": 2,
+   "abrunden_unzulaessig": 1,
+   "anderer_zweig_ganzzahlig": 0,
+   "anderer_zweig_max": 0,
+   "anderer_zweig_optimal": 0,
+   "aufrunden_billiger": 22,
+   "blind_max": 24,
+   "blind_median": 11.0,
+   "blind_optimal": 0,
+   "ecke_gebrochen": 33,
+   "erste200_optimum_ueber_rundung": 0,
+   "gestrichen_max": 2,
+   "gestrichen_median": 0.0,
+   "gestrichen_optimal": 26,
+   "gleich": 8,
+   "groesster_abstand": 1,
+   "instanzen": 2000,
+   "label": "gleich lang (3 von 7), Kosten je Start 1 bis 9",
+   "lp_wert_gebrochen": 15,
+   "nur_schranke": 0,
+   "optimum_ueber_rundung": 4,
+   "schranke_aufgerundet_gleich_opt": 0,
+   "schranke_gleich_opt": 0,
+   "summe_loest": 33,
+   "wert_trifft": 29
+  },
+  "block5": {
+   "abrunden_billiger": 0,
+   "abrunden_unzulaessig": 478,
+   "anderer_zweig_ganzzahlig": 0,
+   "anderer_zweig_max": 0,
+   "anderer_zweig_optimal": 0,
+   "aufrunden_billiger": 0,
+   "blind_max": 5,
+   "blind_median": 2.0,
+   "blind_optimal": 0,
+   "ecke_gebrochen": 478,
+   "erste200_optimum_ueber_rundung": 0,
+   "gestrichen_max": 1,
+   "gestrichen_median": 0.0,
+   "gestrichen_optimal": 474,
+   "gleich": 0,
+   "groesster_abstand": 0,
+   "instanzen": 2000,
+   "label": "ein Block, 5 von 7, Kosten 1",
+   "lp_wert_gebrochen": 478,
+   "nur_schranke": 0,
+   "optimum_ueber_rundung": 0,
+   "schranke_aufgerundet_gleich_opt": 0,
+   "schranke_gleich_opt": 0,
+   "summe_loest": 478,
+   "wert_trifft": 478
+  },
+  "block5_kosten": {
+   "abrunden_billiger": 9,
+   "abrunden_unzulaessig": 54,
+   "anderer_zweig_ganzzahlig": 0,
+   "anderer_zweig_max": 0,
+   "anderer_zweig_optimal": 0,
+   "aufrunden_billiger": 233,
+   "blind_max": 18,
+   "blind_median": 4.0,
+   "blind_optimal": 0,
+   "ecke_gebrochen": 371,
+   "erste200_optimum_ueber_rundung": 9,
+   "gestrichen_max": 2,
+   "gestrichen_median": 0.0,
+   "gestrichen_optimal": 354,
+   "gleich": 75,
+   "groesster_abstand": 2,
+   "instanzen": 2000,
+   "label": "gleich lang (5 von 7), Kosten je Start 1 bis 9",
+   "lp_wert_gebrochen": 186,
+   "nur_schranke": 0,
+   "optimum_ueber_rundung": 64,
+   "schranke_aufgerundet_gleich_opt": 0,
+   "schranke_gleich_opt": 0,
+   "summe_loest": 371,
+   "wert_trifft": 307
+  },
+  "geteilt12": {
+   "abrunden_billiger": 0,
+   "abrunden_unzulaessig": 880,
+   "anderer_zweig_ganzzahlig": 0,
+   "anderer_zweig_max": 0,
+   "anderer_zweig_optimal": 0,
+   "aufrunden_billiger": 0,
+   "blind_max": 4,
+   "blind_median": 2.0,
+   "blind_optimal": 0,
+   "ecke_gebrochen": 1014,
+   "erste200_optimum_ueber_rundung": 0,
+   "gestrichen_max": 1,
+   "gestrichen_median": 0.0,
+   "gestrichen_optimal": 884,
+   "gleich": 0,
+   "groesster_abstand": 0,
+   "instanzen": 2000,
+   "label": "geteilt 2-1-2, Kosten 1, 12 Perioden",
+   "lp_wert_gebrochen": 880,
+   "nur_schranke": 226,
+   "optimum_ueber_rundung": 0,
+   "schranke_aufgerundet_gleich_opt": 226,
+   "schranke_gleich_opt": 226,
+   "summe_loest": 788,
+   "wert_trifft": 1014
+  },
+  "geteilt24": {
+   "abrunden_billiger": 0,
+   "abrunden_unzulaessig": 232,
+   "anderer_zweig_ganzzahlig": 0,
+   "anderer_zweig_max": 0,
+   "anderer_zweig_optimal": 0,
+   "aufrunden_billiger": 0,
+   "blind_max": 9,
+   "blind_median": 3.0,
+   "blind_optimal": 0,
+   "ecke_gebrochen": 278,
+   "erste200_optimum_ueber_rundung": 3,
+   "gestrichen_max": 1,
+   "gestrichen_median": 0.0,
+   "gestrichen_optimal": 216,
+   "gleich": 0,
+   "groesster_abstand": 1,
+   "instanzen": 400,
+   "label": "geteilt 2-1-2, Kosten 1, 24 Perioden",
+   "lp_wert_gebrochen": 232,
+   "nur_schranke": 147,
+   "optimum_ueber_rundung": 6,
+   "schranke_aufgerundet_gleich_opt": 141,
+   "schranke_gleich_opt": 141,
+   "summe_loest": 131,
+   "wert_trifft": 272
+  },
+  "geteilt7": {
+   "abrunden_billiger": 0,
+   "abrunden_unzulaessig": 938,
+   "anderer_zweig_ganzzahlig": 0,
+   "anderer_zweig_max": 0,
+   "anderer_zweig_optimal": 0,
+   "aufrunden_billiger": 0,
+   "blind_max": 5,
+   "blind_median": 1.0,
+   "blind_optimal": 0,
+   "ecke_gebrochen": 938,
+   "erste200_optimum_ueber_rundung": 0,
+   "gestrichen_max": 1,
+   "gestrichen_median": 0.0,
+   "gestrichen_optimal": 851,
+   "gleich": 0,
+   "groesster_abstand": 0,
+   "instanzen": 2000,
+   "label": "geteilt 2-1-2, Kosten 1, 7 Perioden",
+   "lp_wert_gebrochen": 938,
+   "nur_schranke": 0,
+   "optimum_ueber_rundung": 0,
+   "schranke_aufgerundet_gleich_opt": 0,
+   "schranke_gleich_opt": 0,
+   "summe_loest": 938,
+   "wert_trifft": 938
+  },
+  "intervall": {
+   "abrunden_billiger": 0,
+   "abrunden_unzulaessig": 0,
+   "anderer_zweig_ganzzahlig": 0,
+   "anderer_zweig_max": 0,
+   "anderer_zweig_optimal": 0,
+   "aufrunden_billiger": 0,
+   "blind_max": null,
+   "blind_median": null,
+   "blind_optimal": 0,
+   "ecke_gebrochen": 0,
+   "erste200_optimum_ueber_rundung": 0,
+   "gestrichen_max": null,
+   "gestrichen_median": null,
+   "gestrichen_optimal": 0,
+   "gleich": 0,
+   "groesster_abstand": 0,
+   "instanzen": 2000,
+   "label": "Intervall: Längen 3 und 5 ohne Umlauf, Kosten 3 und 4, 7 Perioden",
+   "lp_wert_gebrochen": 0,
+   "nur_schranke": 0,
+   "optimum_ueber_rundung": 0,
+   "schranke_aufgerundet_gleich_opt": 0,
+   "schranke_gleich_opt": 0,
+   "summe_loest": 0,
+   "wert_trifft": 0
+  },
+  "k4": {
+   "abrunden_billiger": 0,
+   "abrunden_unzulaessig": 51,
+   "anderer_zweig_ganzzahlig": 0,
+   "anderer_zweig_max": 0,
+   "anderer_zweig_optimal": 0,
+   "aufrunden_billiger": 0,
+   "blind_max": 2,
+   "blind_median": 2.0,
+   "blind_optimal": 0,
+   "ecke_gebrochen": 522,
+   "erste200_optimum_ueber_rundung": 0,
+   "gestrichen_max": 1,
+   "gestrichen_median": 0.0,
+   "gestrichen_optimal": 514,
+   "gleich": 0,
+   "groesster_abstand": 1,
+   "instanzen": 2000,
+   "label": "K4-Muster, 6 Perioden, 4 Schichten, Kosten 1",
+   "lp_wert_gebrochen": 51,
+   "nur_schranke": 235,
+   "optimum_ueber_rundung": 3,
+   "schranke_aufgerundet_gleich_opt": 232,
+   "schranke_gleich_opt": 232,
+   "summe_loest": 287,
+   "wert_trifft": 519
+  },
+  "zufall": {
+   "abrunden_billiger": 0,
+   "abrunden_unzulaessig": 288,
+   "anderer_zweig_ganzzahlig": 0,
+   "anderer_zweig_max": 0,
+   "anderer_zweig_optimal": 0,
+   "aufrunden_billiger": 0,
+   "blind_max": 3,
+   "blind_median": 1.0,
+   "blind_optimal": 0,
+   "ecke_gebrochen": 295,
+   "erste200_optimum_ueber_rundung": 0,
+   "gestrichen_max": 0,
+   "gestrichen_median": 0.0,
+   "gestrichen_optimal": 295,
+   "gleich": 0,
+   "groesster_abstand": 0,
+   "instanzen": 2000,
+   "label": "10 Zufallsblöcke, Kosten 1, 8 Perioden",
+   "lp_wert_gebrochen": 288,
+   "nur_schranke": 12,
+   "optimum_ueber_rundung": 0,
+   "schranke_aufgerundet_gleich_opt": 12,
+   "schranke_gleich_opt": 12,
+   "summe_loest": 283,
+   "wert_trifft": 295
+  },
+  "zufall_kosten": {
+   "abrunden_billiger": 2,
+   "abrunden_unzulaessig": 49,
+   "anderer_zweig_ganzzahlig": 3,
+   "anderer_zweig_max": 3,
+   "anderer_zweig_optimal": 2,
+   "aufrunden_billiger": 47,
+   "blind_max": 12,
+   "blind_median": 5.0,
+   "blind_optimal": 0,
+   "ecke_gebrochen": 122,
+   "erste200_optimum_ueber_rundung": 3,
+   "gestrichen_max": 3,
+   "gestrichen_median": 0.0,
+   "gestrichen_optimal": 108,
+   "gleich": 15,
+   "groesster_abstand": 2,
+   "instanzen": 2000,
+   "label": "10 Zufallsblöcke, Kosten 1 bis 9, 8 Perioden",
+   "lp_wert_gebrochen": 51,
+   "nur_schranke": 13,
+   "optimum_ueber_rundung": 22,
+   "schranke_aufgerundet_gleich_opt": 11,
+   "schranke_gleich_opt": 4,
+   "summe_loest": 109,
+   "wert_trifft": 100
+  },
+  "zwei": {
+   "abrunden_billiger": 0,
+   "abrunden_unzulaessig": 478,
+   "anderer_zweig_ganzzahlig": 0,
+   "anderer_zweig_max": 0,
+   "anderer_zweig_optimal": 0,
+   "aufrunden_billiger": 0,
+   "blind_max": 5,
+   "blind_median": 2.0,
+   "blind_optimal": 0,
+   "ecke_gebrochen": 481,
+   "erste200_optimum_ueber_rundung": 0,
+   "gestrichen_max": 1,
+   "gestrichen_median": 0.0,
+   "gestrichen_optimal": 477,
+   "gleich": 0,
+   "groesster_abstand": 0,
+   "instanzen": 2000,
+   "label": "Längen 3 und 5, Kosten 1, 7 Perioden",
+   "lp_wert_gebrochen": 478,
+   "nur_schranke": 55,
+   "optimum_ueber_rundung": 0,
+   "schranke_aufgerundet_gleich_opt": 55,
+   "schranke_gleich_opt": 55,
+   "summe_loest": 426,
+   "wert_trifft": 481
+  },
+  "zwei_kosten": {
+   "abrunden_billiger": 0,
+   "abrunden_unzulaessig": 478,
+   "anderer_zweig_ganzzahlig": 0,
+   "anderer_zweig_max": 0,
+   "anderer_zweig_optimal": 0,
+   "aufrunden_billiger": 0,
+   "blind_max": 21,
+   "blind_median": 10.0,
+   "blind_optimal": 0,
+   "ecke_gebrochen": 478,
+   "erste200_optimum_ueber_rundung": 1,
+   "gestrichen_max": 5,
+   "gestrichen_median": 2.0,
+   "gestrichen_optimal": 0,
+   "gleich": 0,
+   "groesster_abstand": 1,
+   "instanzen": 2000,
+   "label": "Längen 3 und 5, Kosten 3 und 4, 7 Perioden",
+   "lp_wert_gebrochen": 478,
+   "nur_schranke": 4,
+   "optimum_ueber_rundung": 2,
+   "schranke_aufgerundet_gleich_opt": 4,
+   "schranke_gleich_opt": 0,
+   "summe_loest": 474,
+   "wert_trifft": 476
+  }
+ },
+ "kaesten": {
+  "geteilt_10_01": {
+   "bedarfe": 1024,
+   "fehlfaelle": 11,
+   "gebrochen": 333,
+   "kleinster": {
+    "bedarf": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    "ganzzahlig": 3,
+    "lp": 2.0
+   }
+  },
+  "geteilt_11_01": {
+   "bedarfe": 2048,
+   "fehlfaelle": 1,
+   "gebrochen": 760,
+   "kleinster": {
+    "bedarf": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "ganzzahlig": 4,
+    "lp": 2.75
+   }
+  },
+  "geteilt_12_01": {
+   "bedarfe": 4096,
+   "fehlfaelle": 1,
+   "gebrochen": 2085,
+   "kleinster": {
+    "bedarf": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "ganzzahlig": 4,
+    "lp": 3.0
+   }
+  },
+  "geteilt_12_02": {
+   "bedarfe": 531441,
+   "fehlfaelle": 28,
+   "gebrochen": 242286,
+   "kleinster": {
+    "bedarf": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "ganzzahlig": 4,
+    "lp": 3.0
+   }
+  },
+  "geteilt_14_01": {
+   "bedarfe": 16384,
+   "fehlfaelle": 700,
+   "gebrochen": 10531,
+   "kleinster": {
+    "bedarf": [
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ganzzahlig": 4,
+    "lp": 3.0
+   }
+  },
+  "geteilt_16_01": {
+   "bedarfe": 65536,
+   "fehlfaelle": 1553,
+   "gebrochen": 31975,
+   "kleinster": {
+    "bedarf": [
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ganzzahlig": 4,
+    "lp": 3.0
+   }
+  },
+  "geteilt_7_01": {
+   "bedarfe": 128,
+   "fehlfaelle": 0,
+   "gebrochen": 71
+  },
+  "geteilt_7_02": {
+   "bedarfe": 2187,
+   "fehlfaelle": 0,
+   "gebrochen": 919
+  },
+  "geteilt_8_01": {
+   "bedarfe": 256,
+   "fehlfaelle": 1,
+   "gebrochen": 173,
+   "kleinster": {
+    "bedarf": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "ganzzahlig": 3,
+    "lp": 2.0
+   }
+  },
+  "geteilt_8_02": {
+   "bedarfe": 6561,
+   "fehlfaelle": 13,
+   "gebrochen": 3643,
+   "kleinster": {
+    "bedarf": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "ganzzahlig": 3,
+    "lp": 2.0
+   }
+  },
+  "geteilt_9_01": {
+   "bedarfe": 512,
+   "fehlfaelle": 9,
+   "gebrochen": 349,
+   "kleinster": {
+    "bedarf": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     0
+    ],
+    "ganzzahlig": 3,
+    "lp": 2.0
+   }
+  },
+  "geteilt_9_02": {
+   "bedarfe": 19683,
+   "fehlfaelle": 147,
+   "gebrochen": 12641,
+   "kleinster": {
+    "bedarf": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     0
+    ],
+    "ganzzahlig": 3,
+    "lp": 2.0
+   }
+  },
+  "k4_01": {
+   "bedarfe": 64,
+   "fehlfaelle": 1,
+   "gebrochen": 10,
+   "kleinster": {
+    "bedarf": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "ganzzahlig": 3,
+    "lp": 2.0
+   }
+  },
+  "k4_03": {
+   "bedarfe": 4096,
+   "fehlfaelle": 20,
+   "gebrochen": 826,
+   "kleinster": {
+    "bedarf": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "ganzzahlig": 3,
+    "lp": 2.0
+   }
+  },
+  "k4eins_01": {
+   "bedarfe": 64,
+   "fehlfaelle": 1,
+   "gebrochen": 10,
+   "kleinster": {
+    "bedarf": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "ganzzahlig": 3,
+    "lp": 2.0
+   }
+  },
+  "k4eins_03": {
+   "bedarfe": 4096,
+   "fehlfaelle": 20,
+   "gebrochen": 812,
+   "kleinster": {
+    "bedarf": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "ganzzahlig": 3,
+    "lp": 2.0
+   }
+  }
+ },
+ "satz": {
+  "gegenprobe_eine_geteilte": {
+   "brechen": 0,
+   "gezogen": 40000,
+   "zulaessig": 35609
+  },
+  "gegenprobe_exakt": {
+   "brechen": 9,
+   "gezogen": 10000,
+   "zulaessig": 991
+  },
+  "gegenprobe_kosten": {
+   "brechen": 22,
+   "gezogen": 10000,
+   "zulaessig": 10000
+  },
+  "mit_obergrenzen": {
+   "abkuerzung_faelle": 0,
+   "abkuerzung_gebrochen": 0,
+   "ecke_gebrochen_zulaessig": 1454,
+   "gezogen": 18000,
+   "mit_gebrochenem_anteil": 1437,
+   "schritt_verletzt": 0,
+   "verfahren_falsch": 0,
+   "verletzungen": 0,
+   "verschachtelt": 14766,
+   "zulaessig": 15265
+  },
+  "ohne_obergrenzen": {
+   "abkuerzung_faelle": 809,
+   "abkuerzung_gebrochen": 33,
+   "ecke_gebrochen_zulaessig": 809,
+   "gezogen": 8000,
+   "mit_gebrochenem_anteil": 788,
+   "schritt_verletzt": 0,
+   "verfahren_falsch": 0,
+   "verletzungen": 0,
+   "verschachtelt": 7157,
+   "zulaessig": 8000
+  }
+ },
+ "serien": {
+  "geteilt_12_1": {
+   "bedarfe": 2000,
+   "fehlfaelle": 0
+  },
+  "geteilt_12_10": {
+   "bedarfe": 2000,
+   "fehlfaelle": 0
+  },
+  "geteilt_12_3": {
+   "bedarfe": 2000,
+   "fehlfaelle": 0
+  },
+  "geteilt_18_1": {
+   "bedarfe": 2000,
+   "fehlfaelle": 71
+  },
+  "geteilt_18_10": {
+   "bedarfe": 2000,
+   "fehlfaelle": 3
+  },
+  "geteilt_18_3": {
+   "bedarfe": 2000,
+   "fehlfaelle": 17
+  },
+  "geteilt_24_1": {
+   "bedarfe": 600,
+   "fehlfaelle": 55
+  },
+  "geteilt_24_10": {
+   "bedarfe": 600,
+   "fehlfaelle": 14
+  },
+  "geteilt_24_3": {
+   "bedarfe": 600,
+   "fehlfaelle": 24
+  },
+  "geteilt_7_1": {
+   "bedarfe": 2000,
+   "fehlfaelle": 0
+  },
+  "geteilt_7_10": {
+   "bedarfe": 2000,
+   "fehlfaelle": 0
+  },
+  "geteilt_7_3": {
+   "bedarfe": 2000,
+   "fehlfaelle": 0
+  },
+  "geteilt_8_1": {
+   "bedarfe": 2000,
+   "fehlfaelle": 7
+  },
+  "geteilt_8_10": {
+   "bedarfe": 2000,
+   "fehlfaelle": 6
+  },
+  "geteilt_8_3": {
+   "bedarfe": 2000,
+   "fehlfaelle": 3
+  }
+ },
+ "tu": {
+  "bau_bestaetigt": 916,
+  "einig": 6000,
+  "kreis_falsch": 0,
+  "kreis_gefunden": 597,
+  "kreis_matrizen": 4000,
+  "kreis_nicht_tu": 614,
+  "netzwerk_faelle": 600,
+  "netzwerk_mit_minus": 595,
+  "netzwerk_zeugen": 0,
+  "nicht_tu": 916,
+  "zeugengroessen": {
+   "3": 890,
+   "4": 25,
+   "5": 1
+  },
+  "zufallsmatrizen": 6000
+ },
+ "zeilenform": {
+  "ecke_gebrochen": 708,
+  "groessen": 11,
+  "instanzen": 11000,
+  "summe_loest": 708
+ }
+}
