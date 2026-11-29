@@ -8,6 +8,11 @@ import numpy as np
 import pandas as pd
 import streamlit as st
 
+# ruff: noqa: E402  (die Hilfsimporte stehen absichtlich hinter dem ersten Aufruf von modul_frisch)
+import modul_frisch
+
+modul_frisch.aktualisieren(__file__)      # vor den Hilfsimporten: nach einem Update neu laden, bevor einzelne Namen importiert werden
+
 import tum_constants as C
 import tum_core
 import tum_evaluation as ev
@@ -22,9 +27,8 @@ import tum_struktur
 import tum_tables
 import tum_tu
 import tum_visualization as V
-import modul_frisch
 
-modul_frisch.aktualisieren(__file__)
+modul_frisch.aktualisieren(__file__)      # zweiter Aufruf: Stand der eben erst geladenen Hilfsmodule merken
 
 TITLE = "Totale Unimodularität und drei Arten zu runden"
 GITHUB = "https://github.com/sebastian-hanisch/"
