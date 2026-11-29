@@ -1,7 +1,6 @@
 # Totale Unimodularität und drei Arten zu runden – Streamlit-Demo
 
-<!-- TODO nach dem Deploy: direkt hierher den Live-Link setzen (Leerzeile davor und danach):
-**[→ Demo live ausprobieren](https://sebastianhanisch-totale-unimodularitaet-demo.streamlit.app/)** -->
+**[→ Demo live ausprobieren](https://sebastianhanisch-totale-unimodularitaet-demo.streamlit.app/)**
 
 Teil der Konzepte-Reihe „Fehlende Ungleichungen: Polyedrische Kombinatorik erklärt“ für die Website „Sebastian Hanisch – Operations Research und Machine Learning“. Die Demo [Alle Ecken, alle Facetten](https://github.com/sebastian-hanisch/ganzzahlige-ecken-demo) fragt an einer Instanz, welche Ungleichungen fehlen. Hier ist die Frage umgekehrt: Wann garantiert die **Struktur der Matrix**, dass für **jeden** ganzzahligen Bedarf keine fehlt, und was bleibt, wenn sie das nicht tut? Danach folgt die Demo zum [Matching-Polytop](https://github.com/sebastian-hanisch/matching-polytop-demo): Der König-Reiter zeigt, warum das Matching-LP auf bipartiten Graphen ganze Zahlen liefert und auf dem Dreieck nicht.
 
