@@ -393,7 +393,7 @@ with st.expander("Vier Stufen: was prüft welche?"):
         {"Stufe": "3. Determinanten", "Was passiert": f"Alle quadratischen Teilmatrizen der Größe nach, wenn es höchstens {format(tum_tu.DET_LIMIT, ',').replace(',', ' ')} sind (eine 12 × 12-Matrix liegt darunter).", "Kann sagen": "TU oder nicht TU"},
         {"Stufe": "4. Ghouila-Houri", "Was passiert": f"Lässt sich jede Zeilenmenge so mit Vorzeichen versehen, dass jede Spaltensumme −1, 0 oder 1 ist? Bis {tum_tu.GH_MAX} Zeilen (oder Spalten).", "Kann sagen": "TU oder nicht TU"},
     ]).set_index("Stufe"))
-    st.caption("Stufe 3 und 4 sind vollständig, aber exponentiell. In Polynomialzeit geht die Erkennung über die Zerlegung nach Seymour (Truemper); das ist hier nicht gebaut.")
+    st.caption("Stufe 3 und 4 sind vollständig, aber exponentiell. Eine Erkennung in polynomieller Zeit folgt aus Seymours Zerlegungssatz (so C. Chekuri, Vorlesungsskript CS 586); sie ist hier nicht gebaut.")
 
 options = ["Matrix Ihrer Instanz", *E.TU_CHOICES, "eigene Spalten (bis 12 × 12)"]
 choice = st.selectbox("Matrix", options, key="e3_matrix")
@@ -565,7 +565,7 @@ with tab_n:
                 f"Nicht TU heißt übrigens nicht automatisch gebrochen: Die [Mehrgüterfluss-Demo]({GITHUB}multicommodity-demo) hat gekoppelte Nebenbedingungen, die die Garantie nehmen, und zählt, wann das LP trotzdem ganzzahlig ist.")
 with tab_g:
     st.markdown("Für die **Gleichungsform** M x = b, x ≥ 0 (M ganzzahlig mit vollem Zeilenrang) reicht eine schwächere Eigenschaft: Alle Ecken sind für **jedes** ganzzahlige b ganzzahlig "
-                "genau dann, wenn M **unimodular** ist, also jede m×m-Unterdeterminante mit m = Zeilenzahl 0, +1 oder −1 ist (Hoffman-Kruskal in Gleichungsform). Kleinere Teilmatrizen sind dafür egal.")
+                "genau dann, wenn M **unimodular** ist, also jede m×m-Unterdeterminante mit m = Zeilenzahl 0, +1 oder −1 ist. Kleinere Teilmatrizen sind dafür egal, denn die Ecken sind Basislösungen B⁻¹b mit m×m-Matrizen B.")
 
 st.markdown("---")
 
@@ -663,7 +663,7 @@ c^\top x = \sum_{i \in I} (Mx)_i + \sum_{j \notin J} x_j \;\geq\; \sum_{i \in I}
 $$
 """)
     st.markdown(r"""mit Gleichheit nur für $x_J = z$ und $x = 0$ sonst: Das LP hat genau ein Optimum, und es ist gebrochen. Weil der LP-Wert $\sum_{i\in I} b_i$ ganzzahlig ist, ist jede ganzzahlige Lösung um mindestens 1 teurer.""")
-    st.markdown(r"""**Literatur.** A. Schrijver, *A Course in Combinatorial Optimization* (offenes Skript, [dict.pdf](https://homepages.cwi.nl/~lex/files/dict.pdf)), Abschnitte 8.2 bis 8.4 (Hoffman-Kruskal, Inzidenz- und Intervallmatrizen, Netzwerkmatrizen als Aufgabe 8.19). C. Chekuri, Vorlesungsskript CS 586, Satz 5.5 (Ghouila-Houri und weitere Kriterien). Die Originalarbeiten von Hoffman/Kruskal und Ghouila-Houri sind nicht eingesehen.""")  # lint-ok: dezimalpunkt (Abschnittsnummern)
+    st.markdown(r"""**Literatur.** A. Schrijver, *A Course in Combinatorial Optimization* (offenes Skript, [dict.pdf](https://homepages.cwi.nl/~lex/files/dict.pdf)), Abschnitte 8.2 bis 8.4 (Hoffman-Kruskal, Inzidenz- und Intervallmatrizen, Netzwerkmatrizen als Aufgabe 8.19). C. Chekuri, Vorlesungsskript CS 586, Satz 5.5 (Ghouila-Houri und weitere Kriterien). Die Angaben zu Hoffman-Kruskal und Ghouila-Houri stützen sich auf diese beiden Skripte.""")  # lint-ok: dezimalpunkt (Abschnittsnummern)
 
 st.markdown("---")
 st.caption(

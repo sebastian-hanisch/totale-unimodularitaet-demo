@@ -35,7 +35,7 @@ Matrix `M` mit Zeilen für Perioden und Spalten für Schichten, `M[p][j] = 1`, w
 
 Alle Beweise stehen im 📐-Expander; die Aussagen sind in `tests/` auf Instanzen nachgerechnet.
 
-1. **Zeilenform und Summenregel:** Bei fester ganzzahliger Summe ist jede Ecke ganzzahlig, die Wertfunktion der Summe ist konvex, also ist der billigere der beiden Summenzweige das ganzzahlige Optimum, für **beliebige** Kosten, auch bei `=` (dann zeigt die Regel auch Unzulässigkeit an). Bei c = 1 und `≥` ist das Optimum der aufgerundete LP-Wert; bei `=` gilt das nur, wenn es überhaupt eine ganzzahlige Lösung gibt. Der Kerngedanke (bei fester Summe ist das Restsystem TU) steht auch bei D. Gijswijt (2005), [Bericht](https://ir.cwi.nl/pub/13372/13372B.pdf), Prop. 1; dort geht es um die ganzzahlige Hülle.
+1. **Zeilenform und Summenregel:** Bei fester ganzzahliger Summe ist jede Ecke ganzzahlig, die Wertfunktion der Summe ist konvex, also ist der billigere der beiden Summenzweige das ganzzahlige Optimum, für **beliebige** Kosten, auch bei `=` (dann zeigt die Regel auch Unzulässigkeit an). Bei c = 1 und `≥` ist das Optimum der aufgerundete LP-Wert; bei `=` gilt das nur, wenn es überhaupt eine ganzzahlige Lösung gibt. Der Kerngedanke (bei fester Summe ist das Restsystem TU) steht auch bei D. Gijswijt (2005), „Integer decomposition for polyhedra defined by nearly totally unimodular matrices“, *SIAM Journal on Discrete Mathematics* 19(3), 798–806, gelesen in der [Autorenfassung im Repositorium des CWI](https://ir.cwi.nl/pub/13372/13372B.pdf), Prop. 1; dort geht es um die ganzzahlige Hülle.
 2. **Ein Block je Schicht, gleiche Kosten, ganzzahliger Bedarf, `≥`** (Obergrenzen je Schicht erlaubt, LP zulässig): Das ganzzahlige Optimum ist die aufgerundete LP-Schichtzahl. **Alle vier Voraussetzungen gehören dazu.**
 3. **Bedarf aus einem Zeugen** (nur für 0/1-Matrizen): Der LP-Wert ist ganzzahlig, das einzige Optimum gebrochen, also kostet jede ganzzahlige Lösung mindestens 1 mehr. Der Gedanke ist die Rückrichtung des Satzes von Hoffman und Kruskal.
 
@@ -145,7 +145,7 @@ Das Preset mit Ganzzahligkeitslücke der [Schichtplanungs-Demo](https://github.c
 
 * Der Bedarf ist erfunden und je Periode unabhängig gezogen. Die Sätze gelten für die Struktur der Matrix, nicht für „Schichtplanung“ allgemein: Ruhezeiten, Qualifikationen, Fixkosten und mehrtägige Regeln fehlen, und zusätzliche Nebenbedingungen können totale Unimodularität zerstören.
 * Alle Zahlen zu gebrochenen Ecken, zur Lösungs-Rundung und zur Summenregel außerhalb der Zeilenform hängen daran, welche optimale Ecke HiGHS (dualer Simplex) liefert. Ob das Polytop bei fester Summe überhaupt eine gebrochene Ecke **hat**, ist für diese Fälle nicht gezählt.
-* Die vollständige TU-Prüfung ist exponentiell. Für große Matrizen ohne erkannte Struktur und ohne ungeraden Kreis bleibt das Ergebnis **offen**; eine polynomielle Erkennung (Zerlegung nach Seymour, Truemper) ist nicht gebaut.
+* Die vollständige TU-Prüfung ist exponentiell. Für große Matrizen ohne erkannte Struktur und ohne ungeraden Kreis bleibt das Ergebnis **offen**; eine Erkennung in polynomieller Zeit über Seymours Zerlegungssatz (so C. Chekuri, [Vorlesungsskript CS 586](https://courses.grainger.illinois.edu/cs586/sp2022/main.pdf)) ist nicht gebaut.
 * Die Reihenfolgesuche ist im schlechtesten Fall exponentiell und hat eine Knotengrenze.
 * Die eigenen Herleitungen sind nicht extern geprüft. Ein Literaturwert als Referenztest ist offen; die Gegenbeispiele sind eigene.
 * Die Zufallsserie in Experiment 5 dauerte auf dem Messrechner etwa 10 bis 20 Sekunden (auf langsameren Rechnern länger) und bricht nach 40 Sekunden mit der Zahl der geprüften Bedarfe ab.
@@ -180,7 +180,7 @@ Das Preset mit Ganzzahligkeitslücke der [Schichtplanungs-Demo](https://github.c
 
 ## Bewusst nicht umgesetzt
 
-Polynomielle TU-Erkennung nach Seymour und Truemper, PQ-Bäume (die Reihenfolge sucht eine Tiefensuche), Netzwerksimplex, Gomory-Schnitte aus dem Tableau, Fixkosten und Wochenregeln (siehe Schichtplanungs-Demo), eine Hüllenrechnung für einzelne Instanzen. Die Einordnung der Zeile „Summe mindestens aufgerundeter LP-Wert“ als Chvátal-Gomory-Ungleichung bleibt außen vor.
+Polynomielle TU-Erkennung über Seymours Zerlegungssatz, PQ-Bäume (die Reihenfolge sucht eine Tiefensuche), Netzwerksimplex, Gomory-Schnitte aus dem Tableau, Fixkosten und Wochenregeln (siehe Schichtplanungs-Demo), eine Hüllenrechnung für einzelne Instanzen. Die Einordnung der Zeile „Summe mindestens aufgerundeter LP-Wert“ als Chvátal-Gomory-Ungleichung bleibt außen vor.
 
 ## Lokal ausführen
 
